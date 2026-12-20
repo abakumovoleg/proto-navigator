@@ -1,4 +1,4 @@
-package dev.rider.proto;
+package io.github.abakumovoleg.proto.navigator;
 
 import com.intellij.openapi.util.text.StringUtil;
 import com.intellij.protobuf.lang.psi.PbFile;

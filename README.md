@@ -4,9 +4,11 @@ A JetBrains Rider plugin for navigating from Protocol Buffers declarations to C#
 
 ## Install
 
-1. Download the [plugin ZIP](dist/proto-navigator-0.2.5.zip) for Rider 2026.3. A [SHA-256 checksum](dist/proto-navigator-0.2.5.zip.sha256) is available alongside it.
+1. Download the [plugin ZIP](dist/proto-navigator-0.2.6.zip) for Rider 2026.3. A [SHA-256 checksum](dist/proto-navigator-0.2.6.zip.sha256) is available alongside it.
 2. In Rider, open **Settings → Plugins → ⚙ → Install Plugin from Disk…** and select the ZIP.
 3. Restart Rider.
+
+If you installed version 0.2.5 or earlier from a ZIP, uninstall it before installing 0.2.6. Rider treats the new plugin ID as a separate installation.
 
 ## Use
 

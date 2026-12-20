@@ -1,4 +1,4 @@
-package dev.rider.proto;
+package io.github.abakumovoleg.proto.navigator;
 
 import com.google.gson.Gson;
 import com.intellij.openapi.actionSystem.AnActionEvent;

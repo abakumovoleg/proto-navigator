@@ -1,4 +1,4 @@
-package dev.rider.proto;
+package io.github.abakumovoleg.proto.navigator;
 
 import com.jetbrains.rd.framework.FrameworkMarshallers;
 import com.jetbrains.rd.framework.ISerializers;

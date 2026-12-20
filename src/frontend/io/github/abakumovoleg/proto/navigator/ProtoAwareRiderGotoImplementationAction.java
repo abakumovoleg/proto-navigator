@@ -1,10 +1,14 @@
-package dev.rider.proto;
+package io.github.abakumovoleg.proto.navigator;
 
-import com.intellij.codeInsight.navigation.actions.GotoImplementationAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
+import com.jetbrains.rider.actions.base.RiderAnAction;
 import org.jetbrains.annotations.NotNull;
 
-public final class ProtoAwareGotoImplementationAction extends GotoImplementationAction {
+public final class ProtoAwareRiderGotoImplementationAction extends RiderAnAction {
+    public ProtoAwareRiderGotoImplementationAction() {
+        super("GotoImplementations", null, null, null, "navigation.goto.implementation");
+    }
+
     @Override
     public void update(@NotNull AnActionEvent event) {
         if (ImplementationNavigation.supports(event)) {
