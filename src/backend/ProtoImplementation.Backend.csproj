@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="$(RiderBackendDir)/JetBrains.Annotations.dll;$(RiderBackendDir)/JetBrains.Lifetimes.dll;$(RiderBackendDir)/JetBrains.Platform.Metadata.dll;$(RiderBackendDir)/JetBrains.Platform.Core.dll;$(RiderBackendDir)/JetBrains.Platform.Shell.dll;$(RiderBackendDir)/JetBrains.Platform.Util.dll;$(RiderBackendDir)/JetBrains.Platform.ProjectModel.dll;$(RiderBackendDir)/JetBrains.Platform.DocumentModel.dll;$(RiderBackendDir)/JetBrains.Platform.RdProtocol.dll;$(RiderBackendDir)/JetBrains.RdFramework.dll;$(RiderBackendDir)/JetBrains.Platform.ComponentModel.dll;$(RiderBackendDir)/JetBrains.ReSharper.Feature.Services.dll;$(RiderBackendDir)/JetBrains.ReSharper.Psi.dll">
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

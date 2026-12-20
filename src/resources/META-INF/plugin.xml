@@ -1,0 +1,19 @@
+<idea-plugin require-restart="true">
+  <id>dev.rider.proto.navigator</id>
+  <name>proto-navigator</name>
+  <version>0.2.5</version>
+  <vendor>proto-navigator</vendor>
+  <description>Navigate from a Protocol Buffers service or RPC to its C# gRPC implementation and find usages of protobuf messages and fields in hand-written C# code.</description>
+  <idea-version since-build="263.8311" until-build="263.*"/>
+  <depends>com.intellij.modules.rider</depends>
+  <depends>idea.plugin.protoeditor</depends>
+  <extensions defaultExtensionNs="com.intellij">
+    <customUsageSearcher implementation="dev.rider.proto.ProtoCSharpUsageSearcher"/>
+  </extensions>
+  <actions>
+    <action id="GotoImplementation" class="dev.rider.proto.ProtoAwareGotoImplementationAction"
+            text="Go to Implementation" overrides="true"/>
+    <action id="ReSharperGotoImplementation" class="dev.rider.proto.ProtoAwareRiderGotoImplementationAction"
+            text="Go to Implementation" overrides="true"/>
+  </actions>
+</idea-plugin>
